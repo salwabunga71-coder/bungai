@@ -1,0 +1,65 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e0f7fa; /* Biru muda sebagai background */
+  color: #0d47a1; /* Biru gelap untuk teks */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  color: #0277bd; /* Biru laut untuk judul */
+  margin-bottom: 20px;
+}
+
+.biodata-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-weight: bold;
+  text-align: left;
+}
+
+input {
+  padding: 10px;
+  border: 2px solid #b3e5fc; /* Biru muda untuk border */
+  border-radius: 5px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #0277bd; /* Biru laut saat fokus */
+  outline: none;
+}
+
+button {
+  background-color: #0277bd; /* Biru laut untuk tombol */
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #01579b; /* Biru gelap saat hover */
+}

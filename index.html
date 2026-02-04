@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biodata Saya</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Biodata Saya</h1>
+      <div class="biodata-section">
+        <label for="nama">Nama Lengkap:</label>
+        <input
+          type="text"
+          id="nama"
+          placeholder="Masukkan nama Anda"
+          onkeyup="cekPanjangNama()"
+        />
+
+        <label for="umur">Umur:</label>
+        <input type="number" id="umur" placeholder="Masukkan umur Anda" />
+
+        <label for="hobi">Hobi:</label>
+        <input type="text" id="hobi" placeholder="Masukkan hobi Anda" />
+
+        <button id="tampilkanBtn" onclick="tampilkanBiodata()">
+          Tampilkan Biodata
+        </button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
